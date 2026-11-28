@@ -2,202 +2,6 @@
   "format": "repo-standards/state/v8",
   "observations": [
     {
-      "phase": "fixes",
-      "scope": {
-        "github-repository-configuration": {
-          "paths": [],
-          "directories": []
-        }
-      },
-      "operation": {
-        "phase": "fixes",
-        "declaration": "github-repository-configuration",
-        "id": "canonical-labels"
-      },
-      "operationIndex": 0,
-      "before": "sha256:6227efe5f070eadcb3fa4c78c1a3dfda1c23e61dca74d7dedc253436c42acaba",
-      "after": "sha256:6227efe5f070eadcb3fa4c78c1a3dfda1c23e61dca74d7dedc253436c42acaba",
-      "changes": {},
-      "boundaryChanges": {},
-      "violations": []
-    },
-    {
-      "phase": "fixes",
-      "scope": {
-        "github-repository-configuration": {
-          "paths": [],
-          "directories": []
-        }
-      },
-      "operation": {
-        "phase": "fixes",
-        "declaration": "github-repository-configuration",
-        "id": "pull-request-integration"
-      },
-      "operationIndex": 1,
-      "before": "sha256:6227efe5f070eadcb3fa4c78c1a3dfda1c23e61dca74d7dedc253436c42acaba",
-      "after": "sha256:6227efe5f070eadcb3fa4c78c1a3dfda1c23e61dca74d7dedc253436c42acaba",
-      "changes": {},
-      "boundaryChanges": {},
-      "violations": []
-    },
-    {
-      "phase": "agent",
-      "scope": {
-        "comments": {
-          "paths": [],
-          "directories": []
-        },
-        "documentation": {
-          "paths": [
-            "GLOSSARY.md",
-            "docs/README.md",
-            "docs/development/README.md"
-          ],
-          "directories": []
-        },
-        "factory-sandbox-image": {
-          "paths": [
-            ".scriptorium/Dockerfile",
-            ".factory/Dockerfile",
-            ".factory/config.json"
-          ],
-          "directories": []
-        },
-        "factory-workflow": {
-          "paths": [],
-          "directories": []
-        },
-        "git-attributes": {
-          "paths": [
-            ".gitattributes"
-          ],
-          "directories": []
-        },
-        "github-repository-configuration": {
-          "paths": [],
-          "directories": []
-        },
-        "project-agent-guidance": {
-          "paths": [
-            "docs/agents/project.md"
-          ],
-          "directories": []
-        },
-        "project-readmes": {
-          "paths": [],
-          "directories": []
-        },
-        "repository-license": {
-          "paths": [
-            "LICENSE"
-          ],
-          "directories": []
-        },
-        "repository-readme": {
-          "paths": [
-            "README.md"
-          ],
-          "directories": []
-        },
-        "typescript-astro-stack": {
-          "paths": [],
-          "directories": []
-        },
-        "typescript-node-stack": {
-          "paths": [],
-          "directories": []
-        },
-        "typescript-vite-stack": {
-          "paths": [],
-          "directories": []
-        }
-      },
-      "before": "sha256:6227efe5f070eadcb3fa4c78c1a3dfda1c23e61dca74d7dedc253436c42acaba",
-      "after": "sha256:6227efe5f070eadcb3fa4c78c1a3dfda1c23e61dca74d7dedc253436c42acaba",
-      "changes": {},
-      "boundaryChanges": {},
-      "violations": []
-    },
-    {
-      "phase": "agent",
-      "scope": {
-        "comments": {
-          "paths": [],
-          "directories": []
-        },
-        "documentation": {
-          "paths": [
-            "GLOSSARY.md",
-            "docs/README.md",
-            "docs/development/README.md"
-          ],
-          "directories": []
-        },
-        "factory-sandbox-image": {
-          "paths": [
-            ".scriptorium/Dockerfile",
-            ".factory/Dockerfile",
-            ".factory/config.json"
-          ],
-          "directories": []
-        },
-        "factory-workflow": {
-          "paths": [],
-          "directories": []
-        },
-        "git-attributes": {
-          "paths": [
-            ".gitattributes"
-          ],
-          "directories": []
-        },
-        "github-repository-configuration": {
-          "paths": [],
-          "directories": []
-        },
-        "project-agent-guidance": {
-          "paths": [
-            "docs/agents/project.md"
-          ],
-          "directories": []
-        },
-        "project-readmes": {
-          "paths": [],
-          "directories": []
-        },
-        "repository-license": {
-          "paths": [
-            "LICENSE"
-          ],
-          "directories": []
-        },
-        "repository-readme": {
-          "paths": [
-            "README.md"
-          ],
-          "directories": []
-        },
-        "typescript-astro-stack": {
-          "paths": [],
-          "directories": []
-        },
-        "typescript-node-stack": {
-          "paths": [],
-          "directories": []
-        },
-        "typescript-vite-stack": {
-          "paths": [],
-          "directories": []
-        }
-      },
-      "before": "sha256:6227efe5f070eadcb3fa4c78c1a3dfda1c23e61dca74d7dedc253436c42acaba",
-      "after": "sha256:6227efe5f070eadcb3fa4c78c1a3dfda1c23e61dca74d7dedc253436c42acaba",
-      "changes": {},
-      "boundaryChanges": {},
-      "violations": []
-    },
-    {
       "phase": "checks",
       "scope": {
         "documentation": {
@@ -214,9 +18,9 @@
         "declaration": "documentation",
         "id": "documentation-navigation"
       },
-      "operationIndex": 2,
-      "before": "sha256:6227efe5f070eadcb3fa4c78c1a3dfda1c23e61dca74d7dedc253436c42acaba",
-      "after": "sha256:6227efe5f070eadcb3fa4c78c1a3dfda1c23e61dca74d7dedc253436c42acaba",
+      "operationIndex": 0,
+      "before": "sha256:336afb4df27fe836d42bafab7a9134626ceeb30292b6b84771aeb9da64b10297",
+      "after": "sha256:336afb4df27fe836d42bafab7a9134626ceeb30292b6b84771aeb9da64b10297",
       "changes": {},
       "boundaryChanges": {},
       "violations": []
@@ -234,9 +38,9 @@
         "declaration": "github-repository-configuration",
         "id": "required-checks"
       },
-      "operationIndex": 3,
-      "before": "sha256:6227efe5f070eadcb3fa4c78c1a3dfda1c23e61dca74d7dedc253436c42acaba",
-      "after": "sha256:6227efe5f070eadcb3fa4c78c1a3dfda1c23e61dca74d7dedc253436c42acaba",
+      "operationIndex": 1,
+      "before": "sha256:336afb4df27fe836d42bafab7a9134626ceeb30292b6b84771aeb9da64b10297",
+      "after": "sha256:336afb4df27fe836d42bafab7a9134626ceeb30292b6b84771aeb9da64b10297",
       "changes": {},
       "boundaryChanges": {},
       "violations": []
@@ -254,9 +58,9 @@
         "declaration": "github-repository-configuration",
         "id": "pull-request-reviewer"
       },
-      "operationIndex": 4,
-      "before": "sha256:6227efe5f070eadcb3fa4c78c1a3dfda1c23e61dca74d7dedc253436c42acaba",
-      "after": "sha256:6227efe5f070eadcb3fa4c78c1a3dfda1c23e61dca74d7dedc253436c42acaba",
+      "operationIndex": 2,
+      "before": "sha256:336afb4df27fe836d42bafab7a9134626ceeb30292b6b84771aeb9da64b10297",
+      "after": "sha256:336afb4df27fe836d42bafab7a9134626ceeb30292b6b84771aeb9da64b10297",
       "changes": {},
       "boundaryChanges": {},
       "violations": []
@@ -274,9 +78,9 @@
         "declaration": "github-repository-configuration",
         "id": "factory-review-policy"
       },
-      "operationIndex": 5,
-      "before": "sha256:6227efe5f070eadcb3fa4c78c1a3dfda1c23e61dca74d7dedc253436c42acaba",
-      "after": "sha256:6227efe5f070eadcb3fa4c78c1a3dfda1c23e61dca74d7dedc253436c42acaba",
+      "operationIndex": 3,
+      "before": "sha256:336afb4df27fe836d42bafab7a9134626ceeb30292b6b84771aeb9da64b10297",
+      "after": "sha256:336afb4df27fe836d42bafab7a9134626ceeb30292b6b84771aeb9da64b10297",
       "changes": {},
       "boundaryChanges": {},
       "violations": []
@@ -294,9 +98,9 @@
         "declaration": "project-readmes",
         "id": "project-readme-structure"
       },
-      "operationIndex": 6,
-      "before": "sha256:6227efe5f070eadcb3fa4c78c1a3dfda1c23e61dca74d7dedc253436c42acaba",
-      "after": "sha256:6227efe5f070eadcb3fa4c78c1a3dfda1c23e61dca74d7dedc253436c42acaba",
+      "operationIndex": 4,
+      "before": "sha256:336afb4df27fe836d42bafab7a9134626ceeb30292b6b84771aeb9da64b10297",
+      "after": "sha256:336afb4df27fe836d42bafab7a9134626ceeb30292b6b84771aeb9da64b10297",
       "changes": {},
       "boundaryChanges": {},
       "violations": []
@@ -316,9 +120,9 @@
         "declaration": "repository-readme",
         "id": "repository-readme-structure"
       },
-      "operationIndex": 7,
-      "before": "sha256:6227efe5f070eadcb3fa4c78c1a3dfda1c23e61dca74d7dedc253436c42acaba",
-      "after": "sha256:6227efe5f070eadcb3fa4c78c1a3dfda1c23e61dca74d7dedc253436c42acaba",
+      "operationIndex": 5,
+      "before": "sha256:336afb4df27fe836d42bafab7a9134626ceeb30292b6b84771aeb9da64b10297",
+      "after": "sha256:336afb4df27fe836d42bafab7a9134626ceeb30292b6b84771aeb9da64b10297",
       "changes": {},
       "boundaryChanges": {},
       "violations": []
@@ -395,56 +199,14 @@
           "directories": []
         }
       },
-      "before": "sha256:6227efe5f070eadcb3fa4c78c1a3dfda1c23e61dca74d7dedc253436c42acaba",
-      "after": "sha256:6227efe5f070eadcb3fa4c78c1a3dfda1c23e61dca74d7dedc253436c42acaba",
+      "before": "sha256:336afb4df27fe836d42bafab7a9134626ceeb30292b6b84771aeb9da64b10297",
+      "after": "sha256:336afb4df27fe836d42bafab7a9134626ceeb30292b6b84771aeb9da64b10297",
       "changes": {},
       "boundaryChanges": {},
       "violations": []
     }
   ],
   "operations": [
-    {
-      "operation": {
-        "declaration": "github-repository-configuration",
-        "phase": "fixes",
-        "id": "canonical-labels"
-      },
-      "process": {
-        "exitCode": 0,
-        "signal": null,
-        "error": null,
-        "timedOut": false
-      },
-      "result": {
-        "format": "repo-standards/result/v2",
-        "status": "unchanged",
-        "message": "GitHub labels already match the canonical configuration for lutzseverino/hemiciclo."
-      },
-      "error": null,
-      "stdout": ".repo-standards/local/operations/0.stdout",
-      "stderr": ".repo-standards/local/operations/0.stderr"
-    },
-    {
-      "operation": {
-        "declaration": "github-repository-configuration",
-        "phase": "fixes",
-        "id": "pull-request-integration"
-      },
-      "process": {
-        "exitCode": 0,
-        "signal": null,
-        "error": null,
-        "timedOut": false
-      },
-      "result": {
-        "format": "repo-standards/result/v2",
-        "status": "unchanged",
-        "message": "GitHub PR integration already matches the canonical configuration for lutzseverino/hemiciclo."
-      },
-      "error": null,
-      "stdout": ".repo-standards/local/operations/1.stdout",
-      "stderr": ".repo-standards/local/operations/1.stderr"
-    },
     {
       "operation": {
         "declaration": "documentation",
@@ -463,8 +225,8 @@
         "message": "Documentation navigation is valid; content placement and usefulness still require maintainer or agent review."
       },
       "error": null,
-      "stdout": ".repo-standards/local/operations/2.stdout",
-      "stderr": ".repo-standards/local/operations/2.stderr"
+      "stdout": ".repo-standards/local/operations/0.stdout",
+      "stderr": ".repo-standards/local/operations/0.stderr"
     },
     {
       "operation": {
@@ -484,8 +246,8 @@
         "message": ".github/required-checks.json is valid."
       },
       "error": null,
-      "stdout": ".repo-standards/local/operations/3.stdout",
-      "stderr": ".repo-standards/local/operations/3.stderr"
+      "stdout": ".repo-standards/local/operations/1.stdout",
+      "stderr": ".repo-standards/local/operations/1.stderr"
     },
     {
       "operation": {
@@ -505,8 +267,8 @@
         "message": ".github/pull-request-reviewer.json is valid."
       },
       "error": null,
-      "stdout": ".repo-standards/local/operations/4.stdout",
-      "stderr": ".repo-standards/local/operations/4.stderr"
+      "stdout": ".repo-standards/local/operations/2.stdout",
+      "stderr": ".repo-standards/local/operations/2.stderr"
     },
     {
       "operation": {
@@ -526,8 +288,8 @@
         "message": "No factory review policy is configured."
       },
       "error": null,
-      "stdout": ".repo-standards/local/operations/5.stdout",
-      "stderr": ".repo-standards/local/operations/5.stderr"
+      "stdout": ".repo-standards/local/operations/3.stdout",
+      "stderr": ".repo-standards/local/operations/3.stderr"
     },
     {
       "operation": {
@@ -547,8 +309,8 @@
         "message": "Project README structure and shared setup and contribution links are valid for 0 concrete targets; Project membership, purpose, commands, configuration, documentation, and duplication of shared instructions still require maintainer or agent review."
       },
       "error": null,
-      "stdout": ".repo-standards/local/operations/6.stdout",
-      "stderr": ".repo-standards/local/operations/6.stderr"
+      "stdout": ".repo-standards/local/operations/4.stdout",
+      "stderr": ".repo-standards/local/operations/4.stderr"
     },
     {
       "operation": {
@@ -565,243 +327,27 @@
       "result": {
         "format": "repo-standards/result/v2",
         "status": "passed",
-        "message": "Repository README structure is valid; factual content still requires maintainer or agent review. The GitHub About description matches the Repository README description."
+        "message": "Repository README structure is valid; factual content still requires maintainer or agent review. The GitHub About description was not compared: Repository README check could not verify lutzseverino/hemiciclo: GitHub returned HTTP 403. Retry later. For full details, run gh api --hostname github.com repos/lutzseverino/hemiciclo."
       },
       "error": null,
-      "stdout": ".repo-standards/local/operations/7.stdout",
-      "stderr": ".repo-standards/local/operations/7.stderr"
+      "stdout": ".repo-standards/local/operations/5.stdout",
+      "stderr": ".repo-standards/local/operations/5.stderr"
     }
   ],
   "retryHistory": [],
   "changeSet": [
     {
-      "path": ".agents/skills/babysit/CREDITS.md",
-      "phases": [
-        "installation"
-      ]
-    },
-    {
-      "path": ".agents/skills/babysit/SKILL.md",
-      "phases": [
-        "installation"
-      ]
-    },
-    {
-      "path": ".agents/skills/babysit/branch-update.mjs",
-      "phases": [
-        "installation"
-      ]
-    },
-    {
-      "path": ".agents/skills/babysit/declared-deletions.mjs",
-      "phases": [
-        "installation"
-      ]
-    },
-    {
-      "path": ".agents/skills/babysit/merge.mjs",
-      "phases": [
-        "installation"
-      ]
-    },
-    {
-      "path": ".agents/skills/babysit/request.mjs",
-      "phases": [
-        "installation"
-      ]
-    },
-    {
-      "path": ".agents/skills/babysit/review-outcome.mjs",
-      "phases": [
-        "installation"
-      ]
-    },
-    {
-      "path": ".agents/skills/babysit/wait.mjs",
-      "phases": [
-        "installation"
-      ]
-    },
-    {
-      "path": ".agents/skills/code-review/CREDITS.md",
-      "phases": [
-        "installation"
-      ]
-    },
-    {
-      "path": ".agents/skills/code-review/SKILL.md",
-      "phases": [
-        "installation"
-      ]
-    },
-    {
-      "path": ".agents/skills/code-review/ownership-facts.mjs",
-      "phases": [
-        "installation"
-      ]
-    },
-    {
-      "path": ".agents/skills/factory/SKILL.md",
-      "phases": [
-        "installation"
-      ]
-    },
-    {
-      "path": ".agents/skills/implement/CREDITS.md",
-      "phases": [
-        "installation"
-      ]
-    },
-    {
-      "path": ".agents/skills/implement/SKILL.md",
-      "phases": [
-        "installation"
-      ]
-    },
-    {
-      "path": ".agents/skills/review/SKILL.md",
-      "phases": [
-        "installation"
-      ]
-    },
-    {
-      "path": ".agents/skills/to-tickets/CREDITS.md",
-      "phases": [
-        "installation"
-      ]
-    },
-    {
-      "path": ".agents/skills/to-tickets/SKILL.md",
-      "phases": [
-        "installation"
-      ]
-    },
-    {
-      "path": ".agents/skills/triage/AGENT-BRIEF.md",
-      "phases": [
-        "installation"
-      ]
-    },
-    {
-      "path": ".agents/skills/triage/CREDITS.md",
-      "phases": [
-        "installation"
-      ]
-    },
-    {
-      "path": ".agents/skills/triage/SKILL.md",
-      "phases": [
-        "installation"
-      ]
-    },
-    {
-      "path": ".agents/skills/triage/ready.mjs",
-      "phases": [
-        "installation"
-      ]
-    },
-    {
-      "path": ".agents/skills/writing-for-agents/CREDITS.md",
-      "phases": [
-        "installation"
-      ]
-    },
-    {
-      "path": ".agents/skills/writing-for-agents/SKILL-MECHANICS.md",
-      "phases": [
-        "installation"
-      ]
-    },
-    {
-      "path": ".github/scripts/validate.mjs",
-      "phases": [
-        "installation"
-      ]
-    },
-    {
-      "path": ".github/workflows/issue-contracts.yml",
-      "phases": [
-        "installation"
-      ]
-    },
-    {
-      "path": ".github/workflows/pr-metadata.yml",
-      "phases": [
-        "installation"
-      ]
-    },
-    {
-      "path": ".github/workflows/sandbox-image.yml",
-      "phases": [
-        "installation"
-      ]
-    },
-    {
-      "path": ".github/workflows/standards-update.yml",
-      "phases": [
-        "installation"
-      ]
-    },
-    {
-      "path": ".scriptorium/config.json",
-      "phases": [
-        "installation"
-      ]
-    },
-    {
-      "path": "CONTRIBUTING.md",
-      "phases": [
-        "installation"
-      ]
-    },
-    {
-      "path": "docs/agents/issue-tracker.md",
-      "phases": [
-        "installation"
-      ]
-    },
-    {
-      "path": "docs/agents/triage-labels.md",
-      "phases": [
-        "installation"
-      ]
-    },
-    {
-      "path": "operations/lib/canonical-labels.mjs",
-      "phases": [
-        "installation"
-      ]
-    },
-    {
-      "path": "scripts/issue-contract-sources.mjs",
-      "phases": [
-        "installation"
-      ]
-    },
-    {
-      "path": "scripts/issue-contract-store.mjs",
-      "phases": [
-        "installation"
-      ]
-    },
-    {
-      "path": "vendor/repo-canon/validate-issue-contract.mjs",
-      "phases": [
-        "installation"
-      ]
-    },
-    {
-      "path": "vendor/repo-canon/validate.mjs",
+      "path": ".agents/skills/repository-standards/SKILL.md",
       "phases": [
         "installation"
       ]
     }
   ],
   "lastComplete": {
-    "run": "bc3d1af6-b76c-44de-913e-ae5496880b76",
-    "inspection": "sha256:68b338b83cb8a913ce13deefff8d141d0ecdb487b2b112e04ad0539a1fa37265",
-    "completedAt": "2026-11-20T20:12:56.383Z",
-    "head": "d00319fb0bfdb43b51138177473acbd51b74f863"
+    "run": "468e9bc4-930a-4099-aaaa-abfb26e15889",
+    "inspection": "sha256:ca9c111ac4ed22b41dbb7820f622e0f02daf625367cdb72a66fbcdc232c7656f",
+    "completedAt": "2026-11-28T15:43:38.528Z",
+    "head": "7636a2ea85ab2bdf3deb3892a1629f91d258254d"
   },
   "baselines": {
     "docs/agents/README.md": {
@@ -1305,7 +851,7 @@
       "executable": false
     },
     ".agents/skills/repository-standards/SKILL.md": {
-      "sha256": "4e331d32a27f003027cfbcfce376f49c8e0743142dc6cd653fe7e31052f61450",
+      "sha256": "155f474ba7cd42b6d0e3d2369156bd9be9d58d8d9f42e45073906cb60331dd97",
       "executable": false
     },
     ".agents/skills/repository-standards/agents/openai.yaml": {
@@ -1488,8 +1034,8 @@
         "message": "Documentation navigation is valid; content placement and usefulness still require maintainer or agent review."
       },
       "error": null,
-      "stdout": ".repo-standards/local/operations/2.stdout",
-      "stderr": ".repo-standards/local/operations/2.stderr"
+      "stdout": ".repo-standards/local/operations/0.stdout",
+      "stderr": ".repo-standards/local/operations/0.stderr"
     },
     {
       "operation": {
@@ -1509,8 +1055,8 @@
         "message": ".github/required-checks.json is valid."
       },
       "error": null,
-      "stdout": ".repo-standards/local/operations/3.stdout",
-      "stderr": ".repo-standards/local/operations/3.stderr"
+      "stdout": ".repo-standards/local/operations/1.stdout",
+      "stderr": ".repo-standards/local/operations/1.stderr"
     },
     {
       "operation": {
@@ -1530,8 +1076,8 @@
         "message": ".github/pull-request-reviewer.json is valid."
       },
       "error": null,
-      "stdout": ".repo-standards/local/operations/4.stdout",
-      "stderr": ".repo-standards/local/operations/4.stderr"
+      "stdout": ".repo-standards/local/operations/2.stdout",
+      "stderr": ".repo-standards/local/operations/2.stderr"
     },
     {
       "operation": {
@@ -1551,8 +1097,8 @@
         "message": "No factory review policy is configured."
       },
       "error": null,
-      "stdout": ".repo-standards/local/operations/5.stdout",
-      "stderr": ".repo-standards/local/operations/5.stderr"
+      "stdout": ".repo-standards/local/operations/3.stdout",
+      "stderr": ".repo-standards/local/operations/3.stderr"
     },
     {
       "operation": {
@@ -1572,8 +1118,8 @@
         "message": "Project README structure and shared setup and contribution links are valid for 0 concrete targets; Project membership, purpose, commands, configuration, documentation, and duplication of shared instructions still require maintainer or agent review."
       },
       "error": null,
-      "stdout": ".repo-standards/local/operations/6.stdout",
-      "stderr": ".repo-standards/local/operations/6.stderr"
+      "stdout": ".repo-standards/local/operations/4.stdout",
+      "stderr": ".repo-standards/local/operations/4.stderr"
     },
     {
       "operation": {
@@ -1590,23 +1136,23 @@
       "result": {
         "format": "repo-standards/result/v2",
         "status": "passed",
-        "message": "Repository README structure is valid; factual content still requires maintainer or agent review. The GitHub About description matches the Repository README description."
+        "message": "Repository README structure is valid; factual content still requires maintainer or agent review. The GitHub About description was not compared: Repository README check could not verify lutzseverino/hemiciclo: GitHub returned HTTP 403. Retry later. For full details, run gh api --hostname github.com repos/lutzseverino/hemiciclo."
       },
       "error": null,
-      "stdout": ".repo-standards/local/operations/7.stdout",
-      "stderr": ".repo-standards/local/operations/7.stderr"
+      "stdout": ".repo-standards/local/operations/5.stdout",
+      "stderr": ".repo-standards/local/operations/5.stderr"
     }
   ],
   "assessments": [
     {
       "format": "repo-standards/assessment/v3",
       "scope": {
-        "inspection": "sha256:68b338b83cb8a913ce13deefff8d141d0ecdb487b2b112e04ad0539a1fa37265",
-        "afterFixes": "sha256:600d333a6a74b4c04b2f9774abf0d718c2b756c0aafa193f5acd716298cb8442"
+        "inspection": "sha256:ca9c111ac4ed22b41dbb7820f622e0f02daf625367cdb72a66fbcdc232c7656f",
+        "afterFixes": "sha256:f30f61d849419868169d2268702b703f33276b632e59198c5cef4b321824cc09"
       },
-      "run": "bc3d1af6-b76c-44de-913e-ae5496880b76",
-      "selection": "sha256:f4c3db05398edfed9bdd2d76d6b6cf7d00269516ff81dcadf122767c53a0eb05",
-      "snapshot": "sha256:600d333a6a74b4c04b2f9774abf0d718c2b756c0aafa193f5acd716298cb8442",
+      "run": "468e9bc4-930a-4099-aaaa-abfb26e15889",
+      "selection": "sha256:dafb004c7ce67f13dc0665bf19a6cfb0faee26b65b8dc6db5945c8b7859ab86c",
+      "snapshot": "sha256:f30f61d849419868169d2268702b703f33276b632e59198c5cef4b321824cc09",
       "declarations": [
         {
           "id": "comments",
@@ -1917,8 +1463,29 @@
       ]
     }
   ],
-  "deferred": [],
+  "deferred": [
+    {
+      "declaration": "github-repository-configuration",
+      "id": "canonical-labels",
+      "reason": "Deferred by a headless update, which never writes to the hosting platform; the next local adopt applies it once its probe is ready. Its probe reports it not ready: GitHub label setup could not verify lutzseverino/hemiciclo: GitHub returned HTTP 403. Retry later. For full details, run gh api --hostname github.com repos/lutzseverino/hemiciclo."
+    },
+    {
+      "declaration": "github-repository-configuration",
+      "id": "pull-request-integration",
+      "reason": "Deferred by a headless update, which never writes to the hosting platform; the next local adopt applies it once its probe is ready. Its probe reports it not ready: GitHub PR integration setup could not verify lutzseverino/hemiciclo: GitHub returned HTTP 403. Retry later. For full details, run gh api --hostname github.com repos/lutzseverino/hemiciclo."
+    }
+  ],
   "reused": [
+    {
+      "id": "scope:comments",
+      "kind": "scope",
+      "evidence": {
+        "discovery": "2e8f42521e7dd6c22c2386bf8411689a470fd976722400f6c42474bcbea76c6d",
+        "rules": "bfd0b3156d4596e5154aa59ddfad6f107106815dd732f6c286f75c1d25ba384f",
+        "draft": "none",
+        "paths": []
+      }
+    },
     {
       "id": "scope:documentation",
       "kind": "scope",
@@ -1935,6 +1502,26 @@
           "docs/agents/triage-labels.md",
           "docs/development/README.md"
         ]
+      }
+    },
+    {
+      "id": "scope:factory-workflow",
+      "kind": "scope",
+      "evidence": {
+        "discovery": "0e23a4587d04ec99790ffe76f8a99f5477ccfa2428b3f46609327fcdef92d435",
+        "rules": "edb11f7aec1635d54e38ef6ed345945cf50a0994621847ca565e7c24273965f3",
+        "draft": "none",
+        "paths": []
+      }
+    },
+    {
+      "id": "scope:github-repository-configuration",
+      "kind": "scope",
+      "evidence": {
+        "discovery": "c76ba654f007222e7c7e0ad555ed0ce214ed7ff55bd4647e585b541d071b8e59",
+        "rules": "72e9c27059e9e43fbcd4420c8fa90310ab049f72267e8ce35cc7ecf0731b4d40",
+        "draft": "none",
+        "paths": []
       }
     },
     {
@@ -1978,6 +1565,20 @@
       }
     },
     {
+      "id": "assessment:comments",
+      "kind": "assessment",
+      "evidence": {
+        "judgedAgainst": {
+          "kind": "rules",
+          "sha256": "bfd0b3156d4596e5154aa59ddfad6f107106815dd732f6c286f75c1d25ba384f"
+        },
+        "scope": {
+          "basis": "declaration",
+          "snapshot": "sha256:f61bb6b747466f440a7bfe1ad8ac8d9c6cc81dd9a69aeeaef10fd61e5e7cfe89"
+        }
+      }
+    },
+    {
       "id": "assessment:documentation",
       "kind": "assessment",
       "evidence": {
@@ -1992,6 +1593,34 @@
       }
     },
     {
+      "id": "assessment:factory-sandbox-image",
+      "kind": "assessment",
+      "evidence": {
+        "judgedAgainst": {
+          "kind": "rules",
+          "sha256": "1ae98cc4905fb486c71e10f4da049c200ea5b12a112ac462bb8dcbeda26e6cb1"
+        },
+        "scope": {
+          "basis": "declaration",
+          "snapshot": "sha256:61ec1f1e5bfce8c9d85e653d1656a24765cf28c12624852d1b0b1a4a821be0c9"
+        }
+      }
+    },
+    {
+      "id": "assessment:factory-workflow",
+      "kind": "assessment",
+      "evidence": {
+        "judgedAgainst": {
+          "kind": "rules",
+          "sha256": "edb11f7aec1635d54e38ef6ed345945cf50a0994621847ca565e7c24273965f3"
+        },
+        "scope": {
+          "basis": "declaration",
+          "snapshot": "sha256:f61bb6b747466f440a7bfe1ad8ac8d9c6cc81dd9a69aeeaef10fd61e5e7cfe89"
+        }
+      }
+    },
+    {
       "id": "assessment:git-attributes",
       "kind": "assessment",
       "evidence": {
@@ -2002,6 +1631,20 @@
         "scope": {
           "basis": "declaration",
           "snapshot": "sha256:cb22cceac89d20efa2011954ac8c5033bf5adb55cc8893fb079b18b8b533e5e5"
+        }
+      }
+    },
+    {
+      "id": "assessment:github-repository-configuration",
+      "kind": "assessment",
+      "evidence": {
+        "judgedAgainst": {
+          "kind": "rules",
+          "sha256": "72e9c27059e9e43fbcd4420c8fa90310ab049f72267e8ce35cc7ecf0731b4d40"
+        },
+        "scope": {
+          "basis": "declaration",
+          "snapshot": "sha256:f61bb6b747466f440a7bfe1ad8ac8d9c6cc81dd9a69aeeaef10fd61e5e7cfe89"
         }
       }
     },
@@ -2120,19 +1763,15 @@
     "typescript-vite-stack": "sha256:f61bb6b747466f440a7bfe1ad8ac8d9c6cc81dd9a69aeeaef10fd61e5e7cfe89"
   },
   "impact": {
-    "derived": "Contextual update: the run asks for contextual work on comments, factory-sandbox-image, factory-workflow, github-repository-configuration, which needs review before it is committed.",
+    "derived": "Exact update: the run asks for no contextual work. Remote setup was deferred for github-repository-configuration/canonical-labels, github-repository-configuration/pull-request-integration: resolve it and run adopt again to apply it.",
     "releases": [
-      {
-        "version": "v0.30.0",
-        "action": null
-      },
       {
         "version": "v0.31.0",
         "action": null
       }
     ],
     "steps": [
-      "Review the contextual work on comments, factory-sandbox-image, factory-workflow, github-repository-configuration.",
+      "Resolve the remote setup for github-repository-configuration/canonical-labels, github-repository-configuration/pull-request-integration, then run adopt again to apply it.",
       "Review and commit the update."
     ]
   }
