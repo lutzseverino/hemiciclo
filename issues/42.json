@@ -1,0 +1,16 @@
+{
+  "issue": "I_kwDOU-q6R88AAAABljCz0Q",
+  "cutoff": "759959ba9f517e6558ad6d9c57e79a971d890631",
+  "migrated": false,
+  "retired": false,
+  "intake": {
+    "original": "Repository hold: the factory pauses pickup in this repository while the factory-speed fixes are delivered by hand.\n\nOwner, 2026-12-05T17:0xZ: \"we have lot to triage so i'm thinking we can do something drastic for the factory while we get everything running and let it start again after\". The fixes: lutzseverino/scriptorium#147, #366, #293, #367, then the Scriptorium v5.0.0 release (#347) installed on the factory host. Running factory runs finish normally.\n\nLifted by closing this issue once the release with those fixes is installed and verified.\n\n*Filed by the orchestrating agent (AI) on the owner's request.*\n",
+    "author": "lutzseverino",
+    "writerRun": null,
+    "writerProof": null,
+    "sourceEdit": {
+      "id": "created:I_kwDOU-q6R88AAAABljCz0Q",
+      "editedAt": null
+    }
+  }
+}
